@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nome": "Lasanha Caseira",
+    "categoria": "Almoço",
+    "nota": 5,
+    "tempo": "60 min",
+    "imagem": "/imagens/lasanha.jpg",
+    "ingredientes": [
+      "500g de massa para lasanha",
+      "500g de carne moída",
+      "300g de mussarela",
+      "300g de molho de tomate"
+    ],
+    "preparo": "Refogue a carne com a cebola. Coloque o molho e faça camadas com a massa, carne e queijo. Leve ao forno até dourar."
+  },
+  {
+    "id": 2,
+    "nome": "Bolo de Chocolate",
+    "categoria": "Sobremesa",
+    "nota": 4,
+    "tempo": "45 min",
+    "imagem": "/imagens/bolo.png",
+    "ingredientes": [
+      "2 xícaras de farinha",
+      "1 xícara de chocolate em pó",
+      "1 xícara de açúcar",
+      "2 ovos"
+    ],
+    "preparo": "Misture os ingredientes, coloque em uma forma untada e leve ao forno por aproximadamente 35 minutos."
+  },
+  {
+    "id": 3,
+    "nome": "Panqueca de Frango",
+    "categoria": "Almoço",
+    "nota": 5,
+    "tempo": "35 min",
+    "imagem": "/imagens/panqueca.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "2 xícaras de leite",
+      "2 xícaras de farinha",
+      "400g de frango"
+    ],
+    "preparo": "Misture os ingredientes da massa. Faça as panquecas, recheie com frango e coloque molho por cima."
+  },
+  {
+    "id": 4,
+    "nome": "Torta de Limão",
+    "categoria": "Sobremesa",
+    "nota": 4,
+    "tempo": "40 min",
+    "imagem": "/imagens/torta.webp",
+    "ingredientes": [
+      "200g de biscoito",
+      "100g de manteiga",
+      "1 lata de leite condensado",
+      "3 limões"
+    ],
+    "preparo": "Triture os biscoitos e misture com a manteiga. Coloque em uma forma e cubra com o creme de limão. Leve à geladeira."
+  },
+  {
+    "id": 5,
+    "nome": "Risoto de Legumes",
+    "categoria": "Jantar",
+    "nota": 5,
+    "tempo": "40 min",
+    "imagem": "/imagens/risoto.jfif",
+    "ingredientes": [
+      "2 xícaras de arroz",
+      "1 cenoura",
+      "1 abobrinha",
+      "1 cebola"
+    ],
+    "preparo": "Refogue a cebola, coloque o arroz e vá adicionando o caldo aos poucos. Depois coloque os legumes."
+  },
+  {
+    "id": 6,
+    "nome": "Brigadeiro Cremoso",
+    "categoria": "Doces",
+    "nota": 5,
+    "tempo": "20 min",
+    "imagem": "/imagens/brigadeiro.png",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "2 colheres de chocolate",
+      "1 colher de manteiga",
+      "Granulado"
+    ],
+    "preparo": "Coloque tudo em uma panela e mexa em fogo baixo até engrossar. Depois coloque o granulado."
+  }
+]
