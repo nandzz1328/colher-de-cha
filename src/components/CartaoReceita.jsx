@@ -1,7 +1,15 @@
+
 function CartaoReceita({ receita }) {
+  const urlImagem = receita.imagem.startsWith("http")
+    ? receita.imagem
+    : `https://nandzz1328.github.io/repositorioframe/imagens/${receita.imagem}`;
+
   return (
     <div className="cartao">
-      <img src={receita.imagem} alt={receita.nome} />
+      <img
+        src={urlImagem}
+        alt={receita.nome}
+      />
 
       <div className="conteudo-cartao">
         <span>{receita.categoria}</span>
