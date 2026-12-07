@@ -15,7 +15,7 @@ function Aplicacao() {
   const [carregando, setCarregando] = useState(true);
 
   useEffect(() => {
-    fetch("/receitas.json")
+    fetch("https://nandzz1328.github.io/repositorioframe")
       .then((resposta) => resposta.json())
       .then((dados) => {
         setReceitas(dados);
