@@ -15,13 +15,21 @@ function Aplicacao() {
   const [carregando, setCarregando] = useState(true);
 
   useEffect(() => {
-    fetch("https://nandzz1328.github.io/repositorioframe")
-      .then((resposta) => resposta.json())
-      .then((dados) => {
-        setReceitas(dados);
-        setCarregando(false);
+    fetch(`${import.meta.env.BASE_URL}receitas.json`)
+      .then((resposta) => {
+        if (!resposta.ok) {
+          throw new Error("Não foi possível carregar o arquivo de receitas.");
+        }
+        return resposta.json();
       })
-      .catch(() => {
+      .then((dados) => {
+        setReceitas(Array.isArray(dados) ? dados : []);
+      })
+      .catch((erro) => {
+        console.error("Erro ao carregar receitas:", erro);
+        setReceitas([]);
+      })
+      .finally(() => {
         setCarregando(false);
       });
   }, []);
@@ -38,7 +46,6 @@ function Aplicacao() {
   return (
     <div className="aplicacao">
       <Cabecalho />
-
       <main>
         <Destaque />
         <BarraPesquisa pesquisar={pesquisarReceita} />
@@ -55,7 +62,6 @@ function Aplicacao() {
 
         <Sobre />
       </main>
-
       <Rodape />
     </div>
   );
