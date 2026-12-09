@@ -1,19 +1,26 @@
-
 function CartaoReceita({ receita }) {
+  const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+    ? import.meta.env.BASE_URL.slice(0, -1)
+    : import.meta.env.BASE_URL;
+
   const urlImagem = receita.imagem.startsWith("http")
     ? receita.imagem
-    : `https://nandzz1328.github.io/repositorioframe/imagens/${receita.imagem}`;
+    : receita.imagem.startsWith("/")
+      ? `${baseUrl}${receita.imagem}`
+      : `${import.meta.env.BASE_URL}${receita.imagem}`;
 
   return (
     <div className="cartao">
       <img
         src={urlImagem}
         alt={receita.nome}
+        onError={(evento) => {
+          evento.currentTarget.style.display = "none";
+        }}
       />
 
       <div className="conteudo-cartao">
         <span>{receita.categoria}</span>
-
         <h3>{receita.nome}</h3>
 
         <div className="estrelas">
@@ -22,7 +29,6 @@ function CartaoReceita({ receita }) {
         </div>
 
         <p>{receita.tempo}</p>
-
         <strong>Ingredientes:</strong>
 
         <ul>
